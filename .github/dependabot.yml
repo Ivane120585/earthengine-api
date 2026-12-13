@@ -4,3 +4,16 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "npm"
+    directories:
+      - "/demos/cloud-functions"
+      - "/demos/server-auth-nodejs"
+      - "/javascript"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "pip"
+    directories:
+      - "/demos/wmts"
+      - "/python"
+    schedule:
+      interval: "weekly"
